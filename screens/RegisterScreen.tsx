@@ -181,7 +181,7 @@ export default function RegisterScreen() {
         behavior={Platform.OS === 'ios' ? 'padding' : 'height'}
         style={styles.keyboardView}>
         <View style={styles.header}>
-          <Text style={styles.logo}>KINETIC</Text>
+          <Text style={styles.logo}>PIKIVA</Text>
           <Pressable style={styles.helpButton} accessibilityRole="button">
             <Ionicons name="help-circle-outline" size={25} color="#484848" />
           </Pressable>

@@ -105,7 +105,7 @@ export default function LoginScreen() {
         <View style={styles.header}>
           <View style={styles.brand}>
             <Ionicons name="flash" size={27} color={colors.primary} />
-            <Text style={styles.logo}>KINETIC</Text>
+            <Text style={styles.logo}>PIKIVA</Text>
           </View>
         </View>
 

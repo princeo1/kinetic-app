@@ -149,7 +149,7 @@ export default function DashboardScreen() {
 
     Alert.alert(
       'Delete Account',
-      'Are you sure you want to permanently delete your KINETIC account?\n\nThis action cannot be undone.\n\nDeleting your account will permanently remove:\n\n• Your account\n• Workout history\n• Attendance records\n• Streaks\n• Muscle history\n• Cardio records\n• Yoga records\n• Any other data associated with your account',
+      'Are you sure you want to permanently delete your PIKIVA account?\n\nThis action cannot be undone.\n\nDeleting your account will permanently remove:\n\n• Your account\n• Workout history\n• Attendance records\n• Streaks\n• Muscle history\n• Cardio records\n• Yoga records\n• Any other data associated with your account',
       [
         {
           text: 'Cancel',
@@ -308,7 +308,7 @@ function DashboardHeader({ onProfilePress }: DashboardHeaderProps) {
           accessibilityLabel="Open menu">
           <Ionicons name="menu" size={25} color={colors.primary} />
         </Pressable>
-        <Text style={styles.logo}>KINETIC</Text>
+        <Text style={styles.logo}>PIKIVA</Text>
       </View>
 
       <Pressable
