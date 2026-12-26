@@ -29,7 +29,7 @@ export const lastSession = {
 
 export const dashboardTabs = [
   { label: 'DASHBOARD', icon: 'speedometer-outline' },
-  { label: 'TRAINING', icon: 'barbell-outline' },
+  { label: 'HABITS', icon: 'checkbox-outline' },
   { label: 'VITALS', icon: 'pulse-outline' },
   { label: 'GEAR', icon: 'options-outline' },
 ] as const;

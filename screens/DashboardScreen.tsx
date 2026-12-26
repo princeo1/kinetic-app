@@ -23,8 +23,8 @@ import {
   KINETIC_COLORS as colors,
   PrimaryButton,
 } from '@/components/AuthControls';
+import { BottomNavigation } from '@/components/BottomNavigation';
 import {
-  dashboardTabs,
   type DashboardStat,
   lastSession,
   type MuscleProgress,
@@ -274,7 +274,7 @@ export default function DashboardScreen() {
         </View>
       </ScrollView>
 
-      <BottomNavigation />
+      <BottomNavigation activeTab="DASHBOARD" />
 
       <RecordWorkoutModal
         visible={isWorkoutModalVisible}
@@ -1251,34 +1251,6 @@ function getLocalDateKey() {
   return `${year}-${month}-${day}`;
 }
 
-function BottomNavigation() {
-  return (
-    <View style={styles.bottomNavigation}>
-      {dashboardTabs.map((tab, index) => {
-        const isActive = index === 0;
-
-        return (
-          <Pressable
-            key={tab.label}
-            style={styles.navItem}
-            accessibilityRole="button"
-            accessibilityState={{ selected: isActive }}>
-            <Ionicons
-              name={tab.icon}
-              size={23}
-              color={isActive ? colors.primary : '#555555'}
-            />
-            <Text style={[styles.navLabel, isActive && styles.navLabelActive]}>
-              {tab.label}
-            </Text>
-            {isActive ? <View style={styles.activeNavIndicator} /> : null}
-          </Pressable>
-        );
-      })}
-    </View>
-  );
-}
-
 const styles = StyleSheet.create({
   safeArea: {
     flex: 1,
@@ -1723,37 +1695,6 @@ const styles = StyleSheet.create({
     fontWeight: '800',
     letterSpacing: 1.3,
     textTransform: 'uppercase',
-  },
-  bottomNavigation: {
-    height: 72,
-    flexDirection: 'row',
-    alignItems: 'stretch',
-    backgroundColor: colors.background,
-    borderTopWidth: StyleSheet.hairlineWidth,
-    borderTopColor: '#292929',
-  },
-  navItem: {
-    flex: 1,
-    minWidth: 0,
-    alignItems: 'center',
-    justifyContent: 'center',
-    gap: 4,
-  },
-  navLabel: {
-    color: '#555555',
-    fontSize: 9,
-    fontWeight: '800',
-    letterSpacing: 1,
-  },
-  navLabelActive: {
-    color: colors.primary,
-  },
-  activeNavIndicator: {
-    position: 'absolute',
-    bottom: 0,
-    width: 32,
-    height: 2,
-    backgroundColor: colors.primary,
   },
   modalOverlay: {
     flex: 1,

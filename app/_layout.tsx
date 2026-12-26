@@ -10,11 +10,14 @@ import {
   AuthSessionProvider,
   useAuthSession,
 } from '@/providers/AuthSessionProvider';
+import { HabitsProvider } from '@/providers/HabitsProvider';
 
 export default function RootLayout() {
   return (
     <AuthSessionProvider>
-      <RootNavigator />
+      <HabitsProvider>
+        <RootNavigator />
+      </HabitsProvider>
     </AuthSessionProvider>
   );
 }
@@ -44,6 +47,11 @@ function RootNavigator() {
 
         <Stack.Protected guard={Boolean(session)}>
           <Stack.Screen name="dashboard" options={{ headerShown: false }} />
+          <Stack.Screen
+            name="habits/index"
+            options={{ headerShown: false, animation: 'none' }}
+          />
+          <Stack.Screen name="habits/[id]" options={{ headerShown: false }} />
         </Stack.Protected>
 
         <Stack.Screen name="modal" options={{ presentation: 'modal', title: 'Modal' }} />
